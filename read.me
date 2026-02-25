@@ -1,0 +1,179 @@
+🛡️ CyberSploit
+Intelligent Web Security Backend API + Dark Streamlit Dashboard
+
+Simple installation guide for non-technical users
+
+📌 
+
+CyberSploit is a lightweight web-security assessment tool that helps users perform safe, informational scans on websites they have permission to test.
+
+It provides:
+
+✔ Scan configuration (target URL, crawl depth)
+✔ Real-time progress feedback
+✔ Visual dashboard with severity charts
+✔ Plugin manager (enabled checks)
+✔ Exportable results (CSV / JSON)
+✔ Dark, neon-themed cybersecurity UI
+
+🧰 System Requirements
+
+Before installing, ensure you have:
+
+✔ Windows 10/11 or Linux
+✔ Python 3.10 or higher
+
+Download Python here:
+https://www.python.org/downloads/
+
+When installing Python, tick "Add to PATH" ✔
+
+📦 1. Download CyberSploit
+
+Place the project folder anywhere on your computer:
+
+C:\Users\YourName\Desktop\cybersploit
+
+
+Your folder structure will look like this:
+
+cybersploit/
+   app/
+      frontend/       ← Streamlit UI
+      scanner/        ← Core scanner engine + plugins
+   venv/ (optional)
+
+🧪 2. Create a virtual environment (recommended)
+
+Open Command Prompt and run:
+
+cd C:\Users\YourName\Desktop\cybersploit
+python -m venv cyber
+
+
+Activate it:
+
+On Windows:
+cyber\Scripts\activate
+
+On Linux/macOS:
+source cyber/bin/activate
+
+📚 3. Install required packages
+
+Inside the activated environment:
+
+pip install -r requirements.txt
+
+
+If you do not have a requirements.txt, install manually:
+
+pip install flask streamlit requests pandas aiohttp beautifulsoup4 altair tldextract
+
+🔑 4. Create the secrets file (required)
+
+Create a folder:
+
+cybersploit/.streamlit/
+
+
+Inside it, create a file:
+
+secrets.toml
+API_BASE = "http://127.0.0.1:8000"
+
+🚀 5. Running CyberSploit
+
+CyberSploit runs as a single, fully integrated application.
+
+In your terminal, activate your environment:
+
+cd C:\Users\YourName\Desktop\cybersploit
+cyber\Scripts\activate
+
+
+Then run:
+
+streamlit run app/frontend/streamlit_ui_dark.py
+
+
+Your browser will automatically open:
+
+👉 http://localhost:8501
+
+🌍 6. Deploying for Free (Streamlit Community Cloud)
+
+You can host CyberSploit online 24/7 for free using Streamlit Community Cloud.
+
+1. Create a GitHub account and push this folder to a new public or private repository.
+2. Go to https://share.streamlit.io/ and log in with GitHub.
+3. Click "New App".
+4. Select your CyberSploit repository.
+5. Set the Main file path to: `app/frontend/streamlit_ui_dark.py`
+6. Click "Advanced Settings" and paste your `OPENAI_API_KEY` in the Secrets section.
+7. Click Deploy!
+
+🖥️ 6. Using CyberSploit
+
+The dashboard includes:
+
+🔹 Scan Configuration
+
+Target website
+
+Crawl depth
+
+Concurrency settings
+
+🔹 Real-Time Scanner
+
+Loading animation
+
+Progress indicator
+
+Number of pages processed
+
+🔹 Findings Table
+
+Page scanned
+
+HTTP status
+
+Plugin triggered
+
+Severity (info, low, medium, high)
+
+🔹 Visual Charts
+
+Severity breakdown (bar chart)
+
+🔹 Export Results
+
+JSON
+
+CSV
+
+🔹 Plugin Manager
+
+Shows all enabled checks from your backend.
+
+💡 Safety Notice
+
+CyberSploit only performs informational checks (non-invasive).
+However, you must only scan websites you own or have written permission to test.
+
+Unauthorized scanning may violate laws.
+
+❓ Troubleshooting
+🔸 Issue: "ModuleNotFoundError: No module named app"
+
+Solution: Run Streamlit from the root folder of the project, not from inside the `frontend` folder.
+
+🔸 Issue: "No secrets found" or OpenAI features disabled
+
+Solution: Create:
+
+cybersploit/.streamlit/secrets.toml
+
+And add:
+OPENAI_API_KEY = "sk-..."

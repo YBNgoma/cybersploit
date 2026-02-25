@@ -1,0 +1,11 @@
+aiohttp
+beautifulsoup4
+streamlit
+flask
+flask-cors
+pyyaml
+tldextract
+pandas
+requests
+altair
+openai

@@ -1,0 +1,7 @@
+# config/plugins.yaml
+enabled:
+  - HeaderChecks
+  - TLSCheck
+  - HTTPSecurity
+  - ComponentChecks
+  - SensitiveFileCheck
